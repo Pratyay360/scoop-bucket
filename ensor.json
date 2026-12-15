@@ -6,21 +6,21 @@
             "bin": [
                 "ensor.exe"
             ],
-            "hash": "bd09cd67748fa015f7e3089f8fe9adb3f504eeefa2572a4814ed9b1aa0dc4fbc"
+            "hash": "28a7b096bc103c0f3f48e6d8052ebb99c4e140bbc03007864c72356a078d2b29"
         },
         "64bit": {
             "url": "https://github.com/Pratyay360/ensor/releases/download/0.5.0/ensor_Windows_x86_64.zip",
             "bin": [
                 "ensor.exe"
             ],
-            "hash": "b260fa03460dc274a753a524aac030251c838af5081997e961e1f241c7da7bbd"
+            "hash": "ba64f44c35984c07c8c03a05a5122571d685e498fba8b91847c52b4a9a846533"
         },
         "arm64": {
             "url": "https://github.com/Pratyay360/ensor/releases/download/0.5.0/ensor_Windows_arm64.zip",
             "bin": [
                 "ensor.exe"
             ],
-            "hash": "c7045d399200812c65d449f05cdd5213f695f87137833235207be26baf0013fd"
+            "hash": "443629397cfa8b8adfa3f9d17330c015fc94a553a1e241b40ea7479c8bb97963"
         }
     },
     "homepage": "https://github.com/Pratyay360/ensor",
