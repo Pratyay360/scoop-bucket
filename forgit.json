@@ -1,26 +1,26 @@
 {
-    "version": "0.3.7",
+    "version": "0.3.8",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/Pratyay360/forgit/releases/download/0.3.7/forgit_Windows_i386.zip",
+            "url": "https://github.com/Pratyay360/forgit/releases/download/0.3.8/forgit_Windows_i386.zip",
             "bin": [
                 "forgit.exe"
             ],
-            "hash": "be93425709edcc7df84df1b10c8de8cf83b2a2aa653ab1ac0f644fffeb60ffed"
+            "hash": "6db3cb2668b3beb4b68bb0807f9be5feeac575ac59f7a42c509e1912a449776c"
         },
         "64bit": {
-            "url": "https://github.com/Pratyay360/forgit/releases/download/0.3.7/forgit_Windows_x86_64.zip",
+            "url": "https://github.com/Pratyay360/forgit/releases/download/0.3.8/forgit_Windows_x86_64.zip",
             "bin": [
                 "forgit.exe"
             ],
-            "hash": "ce21defe21f6f13d1da182c26313d4a20fc5c6ff0ea5f8828bef8abae58e1c79"
+            "hash": "683188becef4fb263d66be0536b6114de1c1b7b2f41396ff1de435f80a350fd3"
         },
         "arm64": {
-            "url": "https://github.com/Pratyay360/forgit/releases/download/0.3.7/forgit_Windows_arm64.zip",
+            "url": "https://github.com/Pratyay360/forgit/releases/download/0.3.8/forgit_Windows_arm64.zip",
             "bin": [
                 "forgit.exe"
             ],
-            "hash": "262fe7e603e7a2feb9ebf2df19ec9896b22b6931f134b1bd4ebd271287012690"
+            "hash": "7cb48cd1a2171e9f14a2f77e4197c75e28e9ab0311cc8188401806f0cbf7b2be"
         }
     },
     "homepage": "https://github.com/Pratyay360/forgit",
